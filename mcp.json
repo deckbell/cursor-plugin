@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deckbell": {
+      "type": "http",
+      "url": "https://api.deckbell.com/mcp"
+    }
+  }
+}

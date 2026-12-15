@@ -1,0 +1,16 @@
+{
+  "name": "deckbell",
+  "displayName": "Deckbell",
+  "version": "1.0.0",
+  "description": "Work with your Deckbell issues, documents and team chat from Cursor: find, create and update issues, read and edit docs, and post messages.",
+  "author": {
+    "name": "Deckbell"
+  },
+  "homepage": "https://deckbell.com",
+  "repository": "https://github.com/deckbell/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "keywords": ["deckbell", "issue-tracker", "project-management", "documents", "chat", "mcp"],
+  "mcpServers": "./mcp.json"
+}
